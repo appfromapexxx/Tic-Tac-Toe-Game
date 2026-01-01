@@ -1,0 +1,36 @@
+# Python 虛擬環境
+.venv/
+venv/
+env/
+ENV/
+
+# Python 快取
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 套件安裝
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+
+# IDE 與編輯器
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 測試與覆蓋率
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# uv 鎖定檔（可選，若需要追蹤可移除此行）
+uv.lock

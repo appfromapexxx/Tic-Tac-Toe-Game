@@ -1,0 +1,18 @@
+[project]
+name = "tic-tac-toe-game"
+version = "2.0.0"
+description = "使用 Python Tkinter 建立的圈圈叉叉遊戲"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "appfromape" }]
+keywords = ["game", "tic-tac-toe", "tkinter", "python"]
+
+# Tkinter 為 Python 標準庫，無需額外依賴
+dependencies = []
+
+[project.scripts]
+tic-tac-toe = "main:TicTacToeGame"
+
+[dependency-groups]
+dev = []
